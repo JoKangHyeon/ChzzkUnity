@@ -7,6 +7,10 @@ Unity Chzzk chatting/donation/subscription Connection<br><br>
 
 CHZZK의 비공식 API 라이브러리입니다.<br><br>
 
+## 주의사항
+해당 라이브러리는 공식 API를 통해 작동하지 않습니다.
+공식 API 출시되었기 때문에, 사용을 권장드리지 않습니다.
+
 ## 설치방법
 > 유니티 2023.1이상에서만 동작합니다.
 
